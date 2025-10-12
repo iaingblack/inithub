@@ -31,3 +31,16 @@ To see routes do this
 ```bash
 bin/rails routes
 ```
+
+To see the rails console and interact with things, do this (assuming app/controllers/cloud_configs_controller)
+
+```bash
+bin/rails console
+CloudConfig.all
+```
+
+Then, we an see how the view actually displays this in the app/views/cloud_configs/index.html.erb
+
+The basic way it all works is this;
+
+User Request -> Route -> Controller Action -> Fetches Data (Model) -> Render View
