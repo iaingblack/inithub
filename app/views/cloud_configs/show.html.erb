@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @cloud_config %>
+
+<div>
+  <%= link_to "Edit this cloud config", edit_cloud_config_path(@cloud_config) %> |
+  <%= link_to "Back to cloud configs", cloud_configs_path %>
+
+  <%= button_to "Destroy this cloud config", @cloud_config, method: :delete %>
+</div>

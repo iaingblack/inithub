@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Cloud configs" %>
+
+<h1>Cloud configs</h1>
+
+<div id="cloud_configs">
+  <% @cloud_configs.each do |cloud_config| %>
+    <%= render cloud_config %>
+    <p>
+      <%= link_to "Show this cloud config", cloud_config %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New cloud config", new_cloud_config_path %>

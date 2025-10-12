@@ -1,0 +1,2 @@
+class CloudConfig < ApplicationRecord
+end

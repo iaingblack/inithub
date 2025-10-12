@@ -1,24 +1,33 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Setup
 
-Things you may want to cover:
+To setup do this.
 
-* Ruby version
+Start a server
 
-* System dependencies
+```bash
+rails server
+```
 
-* Configuration
+```bash
+rails generate scaffold CloudConfig name:string config:text
+bin/rails db:migrate
+```
 
-* Database creation
+To see DB, run something invoke
 
-* Database initialization
+```bash
+sqlite3 storage/development.sqlite3
+.schema
+.tables
+select * from cloud_configs
+```
 
-* How to run the test suite
+Go to: [http://localhost:3000/cloud_configs]
 
-* Services (job queues, cache servers, search engines, etc.)
+To see routes do this
 
-* Deployment instructions
-
-* ...
+```bash
+bin/rails routes
+```

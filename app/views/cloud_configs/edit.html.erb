@@ -1,0 +1,12 @@
+<% content_for :title, "Editing cloud config" %>
+
+<h1>Editing cloud config</h1>
+
+<%= render "form", cloud_config: @cloud_config %>
+
+<br>
+
+<div>
+  <%= link_to "Show this cloud config", @cloud_config %> |
+  <%= link_to "Back to cloud configs", cloud_configs_path %>
+</div>
