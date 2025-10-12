@@ -44,3 +44,14 @@ Then, we an see how the view actually displays this in the app/views/cloud_confi
 The basic way it all works is this;
 
 User Request -> Route -> Controller Action -> Fetches Data (Model) -> Render View
+
+## Kamal
+
+Edit config/deploy.yaml
+
+Setup a dockerhub token and run something like this
+
+```bash
+export KAMAL_REGISTRY_PASSWORD=sdmasdlkalsdmsad
+kamal setup
+```
