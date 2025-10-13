@@ -55,3 +55,16 @@ Setup a dockerhub token and run something like this
 export KAMAL_REGISTRY_PASSWORD=sdmasdlkalsdmsad
 kamal setup
 ```
+
+Then to manage it you can do these
+
+```bash
+# Stop
+kamal app stop
+# Start
+kamal app start
+# Reboot
+kama app boot
+# Other Options
+kamal app help
+```
